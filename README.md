@@ -11,5 +11,5 @@ more than 16 pieces, up to 15,000 in the late endgame, so the
 engine spends its search where games are won. Evaluation: material
 (man 100, king 130) + piece-square tables + a trade bonus.
 
-`main.py` is the packed entrypoint (3,917 bytes, LZMA + base85 so it stays
-valid UTF-8; it unpacks to `dev/engine.min.py`).
+`main.py` is the packed entrypoint (3,999 bytes, LZMA + base85 so it stays
+valid UTF-8; it unpacks to the readable source in `dev/engine.min.py`).
