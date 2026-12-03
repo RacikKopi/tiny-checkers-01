@@ -1,7 +1,10 @@
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/RacikKopi/tiny-checkers-01/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/RacikKopi/tiny-checkers-01/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+
 # tiny-checkers-01
 
-A from-scratch checkers engine for the make.fun
-tiny-checkers-01-run-20261201 bounty (Python 3.13, stdlib only, MIT).
+A from-scratch checkers engine for the [make.fun](https://make.fun/bounty/tiny-checkers-01-run-20261201) tiny-checkers-01-run-20261201 bounty (Python 3.13, stdlib only, MIT).
 
 Bitboard negamax with alpha-beta, transposition table, killer moves,
 history heuristic, capture quiescence and iterative deepening to a
